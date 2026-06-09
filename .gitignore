@@ -1,0 +1,34 @@
+# ── Export files — never commit your actual data ─────────────
+exports/*/
+!exports/example_project/
+!exports/example_project/PLACE_FILES_HERE.md
+
+# ── Logs — contain Linear issue IDs and personal data ────────
+logs/
+
+# ── Team configs — contain your real project paths ───────────
+teams/*/
+!teams/example_project/
+!teams/example_project/config.json
+
+# ── ZIP extraction markers ────────────────────────────────────
+*.extracted
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# ── macOS ────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE ──────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,4 @@
+{
+  "pivotal_att_dir": "exports/example_project",
+  "_comment": "CSV files are auto-detected from pivotal_att_dir \u2014 no need to set pivotal_csv or litetracker_csv unless filenames are ambiguous. Override by adding: \"pivotal_csv\": \"path/to/file.csv\""
+}
